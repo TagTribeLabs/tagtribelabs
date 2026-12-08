@@ -113,6 +113,35 @@
       padding: 25px;
     }
 
+    .app-card-link {
+      display: block;
+      color: #ffffff;
+      text-decoration: none;
+      cursor: pointer;
+      transition: border-color 0.2s ease,
+                  background-color 0.2s ease,
+                  transform 0.2s ease;
+    }
+
+    .app-card-link:hover {
+      background: #1c2530;
+      border-color: #58a6ff;
+      transform: translateY(-3px);
+    }
+
+    .app-card-link:focus-visible {
+      outline: 2px solid #58a6ff;
+      outline-offset: 4px;
+    }
+
+    .visit-app {
+      display: block;
+      color: #58a6ff;
+      font-size: 0.9rem;
+      font-weight: bold;
+      margin-top: 18px;
+    }
+
     .app-icon {
       font-size: 2rem;
       margin-bottom: 12px;
@@ -248,14 +277,27 @@
 
       <div class="apps">
 
-        <div class="app-card">
+        <!-- TRIBETAC TORCH - ACTIVE WEBSITE LINK -->
+
+        <a class="app-card app-card-link"
+           href="https://tribetactorch.app">
+
           <div class="app-icon">🔦</div>
+
           <h3>TribeTac Torch</h3>
+
           <p>
             A fun new take on the everyday
             flashlight.
           </p>
-        </div>
+
+          <span class="visit-app">
+            Visit App Website &rarr;
+          </span>
+
+        </a>
+
+        <!-- TRIBETAC REWIND -->
 
         <div class="app-card">
           <div class="app-icon">🧭</div>
@@ -266,6 +308,8 @@
           </p>
         </div>
 
+        <!-- WATER DUCKY -->
+
         <div class="app-card">
           <div class="app-icon">💧</div>
           <h3>Water Ducky</h3>
@@ -274,6 +318,8 @@
             on top of your daily hydration.
           </p>
         </div>
+
+        <!-- GATHERTABLE -->
 
         <div class="app-card">
           <div class="app-icon">🍽️</div>
